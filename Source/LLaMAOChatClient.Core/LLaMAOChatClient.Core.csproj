@@ -24,7 +24,7 @@
 		<PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="8.0.1" />
 		<PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
 		<PackageReference Include="Microsoft.SemanticKernel.Connectors.Ollama" Version="1.33.0-alpha" />
-		<PackageReference Include="Microsoft.SemanticKernel.Core" Version="1.33.0" />
+		<PackageReference Include="Microsoft.SemanticKernel.Core" Version="1.70.0" />
 	</ItemGroup>
 
 	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
